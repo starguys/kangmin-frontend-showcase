@@ -1,0 +1,26 @@
+{
+  "name": "kangmin-frontend-showcase",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Frontend showcase with Next.js apps and Playwright E2E testing",
+  "scripts": {
+    "dev": "pnpm -r dev",
+    "build": "pnpm -r build",
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:report": "playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "e2e-testing",
+    "nextjs",
+    "monorepo",
+    "testing"
+  ],
+  "author": "kangmin",
+  "license": "MIT",
+  "packageManager": "pnpm@9.14.2",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
